@@ -1,0 +1,40 @@
+  body {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .container {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+  }
+
+  /* Main image with hover change */
+  .hover-img {
+    width: 300px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.1s;
+  }
+  .hover-img:hover {
+    content: url("https://i.postimg.cc/R0KqRjMW/screaming-cat-pixel-art-meme-600nw-2421703801-removebg-preview.png"); /* Change this to your hover image */
+  }
+
+  /* Button as image - centered above */
+  .btn-img {
+    position: absolute;
+    top: 70%; /* distance above image */
+    left: 50%;
+    transform: translateX(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-img img {
+    width: 160px;
+    height: auto;
+  }
